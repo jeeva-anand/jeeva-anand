@@ -1,4 +1,4 @@
-# Anand, 👨‍💻  Data Analyst @ Nisje
+# Anand, 👨‍💻  Data Analyst
 
 <!-- - 👨‍🎓 MSc AI @ De Montfort University Dubai  -->
 
