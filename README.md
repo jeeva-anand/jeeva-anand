@@ -1,6 +1,6 @@
 # Anand, 👨‍💻  Data Analyst @ Nisje
 
-<-- - 👨‍🎓 MSc AI @ De Montfort University Dubai  -->
+<!-- - 👨‍🎓 MSc AI @ De Montfort University Dubai  -->
 
 - 💻 I work for Nisje
 - 📝 I blog at [anand.dev/blog](https://medium.com/@jeevaanand93002).
