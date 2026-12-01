@@ -7,6 +7,26 @@
 
 To know more about me, visit [anand.dev/about](https://jeevaanand.vercel.app/).<br/><br/>
 
+## Work Experience
+
+| 🏢 Company | 💼 Role | ⏰ Duration |
+| --- | --- | --- |
+| [Ainqa](https://www.ainqa.com/) | Software Engineer | Jun 2021 - Jun 2022 |
+| [St Joseph's University](https://www.sju.edu.in/) | Assistant Professor | Aug 2024 - Jan 2026 
+
+<!--
+| [HKBK College of Engineering](https://www.hkbk.edu.in/) | Assistant Professor | Aug 2024 - Jun 2025 |
+-->
+<br/>
+
+## Leadership Experience
+
+| 🏫 Organization Name | 📅 Date  | 🌟 Role  
+| --- | --- | --- |
+| Pioneer College, Coimbatore | June 2019 - May - 2021 | Information Technology Club head 
+| St Joseph's University | Aug 2024 - May - 2025 | Coding & Debugging Event Head
+<br/>
+
 ## Competitive Experience
 
 | 🏫 Collge Name| 👨‍💻 Event |📅 Date  | 🌟 Place  |🔗 Link |
@@ -18,15 +38,13 @@ To know more about me, visit [anand.dev/about](https://jeevaanand.vercel.app/).<
 | [Hindusthan College, Coimbatore](https://hicet.ac.in/) |Coding & Debugging | 07 Feb 2020  |<p align="center">Third </p>| [Click](https://drive.google.com/file/d/16UFWWk5AwMaRVx75rUAyNFFPOVLqb0_x/view)   
 
 <br/>
+## Awards & Achievements
 
-## Leadership Experience
+| 🏫 Organization Name | 📅 Date  | 🌟 Award  |🔗 Link |
+| --- | --- | --- | --- | 
+| Pioneer College, Coimbatore | 02 June 2022 | Best Outgoing Student Award | [Click](https://media.licdn.com/dms/image/D562DAQG5I6Tdx-HXaQ/profile-treasury-image-shrink_800_800/0/1685180860661?e=1718704800&v=beta&t=V8yGncI2I2TJOd3TU_L8_tGi_7mTt24BwFg1PZZ82uc) 
 
-| 🏫 Organization Name | 📅 Date  | 🌟 Role  
-| --- | --- | --- |
-| Pioneer College, Coimbatore | June 2019 - May - 2021 | Information Technology Club head 
-| St Joseph's University | Aug 2024 - May - 2025 | Coding & Debugging Event Head
 <br/>
-
 ## My Projects
 
 <!-- HASHNODE_Project:START -->
@@ -83,27 +101,6 @@ A content-based recommendation System that suggests similar courses using Natura
 <br/> 
 A data-driven NLP application that transforms raw WhatsApp chat exports into actionable insights using Python and Streamlit. Explore conversation trends, user behavior, emoji patterns, word usage, and communication dynamics through interactive analytics...... </p> <br/> <br/>
 
-
-## Awards & Achievements
-
-| 🏫 Organization Name | 📅 Date  | 🌟 Award  |🔗 Link |
-| --- | --- | --- | --- | 
-| Pioneer College, Coimbatore | 02 June 2022 | Best Outgoing Student Award | [Click](https://media.licdn.com/dms/image/D562DAQG5I6Tdx-HXaQ/profile-treasury-image-shrink_800_800/0/1685180860661?e=1718704800&v=beta&t=V8yGncI2I2TJOd3TU_L8_tGi_7mTt24BwFg1PZZ82uc) 
-
-<br/>
-
-## Work Experience
-
-| 🏢 Company | 💼 Role | ⏰ Duration |
-| --- | --- | --- |
-| [Ainqa](https://www.ainqa.com/) | Software Engineer | Jun 2021 - Jun 2022 |
-| [St Joseph's University](https://www.sju.edu.in/) | Assistant Professor | Aug 2024 - Jan 2026 
-
-<!--
-| [HKBK College of Engineering](https://www.hkbk.edu.in/) | Assistant Professor | Aug 2024 - Jun 2025 |
--->
-<br/>
-
 ## My Blogs
 
 <!-- HASHNODE_BLOG:START -->
@@ -115,13 +112,11 @@ A data-driven NLP application that transforms raw WhatsApp chat exports into act
 <br/> 
 The history of AI and ML has been exponential in the past five years. We can use AI/ML in sports analytics and activities, manufacturing and production, virtual assistants or chatbots, and so on. We know the list is endless. Are you ready to go back to the past and..... </p> <br/> <br/>
 
-
 <p align="left">
 <a href="https://medium.com/@jeevaanand93002/the-history-of-ai-part-2-b600ea8db2a4" title="The Evolution of Artificial Intelligence Part 2"><img src="https://miro.medium.com/v2/resize:fit:828/format:webp/1*z171Uz5z80EZf5k20sxV1w.jpeg" alt="The Evolution of Artificial Intelligence Part 2" width="250px" align="left" /></a>
 <a href="https://medium.com/@jeevaanand93002/the-history-of-ai-part-2-b600ea8db2a4" title="The Evolution of Artificial Intelligence Part 2"><strong>The Evolution of Artificial Intelligence -Part 2</strong></a>
 <div><strong>24 March 2024</strong> | <strong>Updated: 4 April 2024</strong></div>
 <br/> Shakey the robot represents a significant milestone in the history of robotics and artificial intelligence. Developed during the late 1960s and early 1970s at Stanford Research Institute (now SRI International), Shakey is often considered the first general-purpose mobile robot.....</p> <br/> <br/>
-
 
 <p align="left">
 <a href="https://medium.com/@jeevaanand93002/the-history-of-ai-part-3-673d9af57be4" title="The Evolution of Artificial Intelligence Part 3"><img src="https://miro.medium.com/v2/resize:fit:828/format:webp/1*yNPWvXZKsq7LFb2zXVaCSg.jpeg" alt="The Evolution of Artificial Intelligence Part 3" width="250px" align="left" /></a>
