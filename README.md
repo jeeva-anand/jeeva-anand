@@ -6,8 +6,8 @@
 - 📜 [My Resume](https://drive.google.com/file/d/13CJdFag86FhBb2O0ZoPSu-dDCX1KyVoe/view?usp=sharing).
 
 To know more about me, visit [anand.dev/about](https://jeevaanand.vercel.app/).<br/><br/>
-
 <hr/>
+
 ## Work Experience
 
 | 🏢 Company | 💼 Role | ⏰ Duration |
