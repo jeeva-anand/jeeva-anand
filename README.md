@@ -1,7 +1,8 @@
-# Anand, 👨‍💻  Machine Learning Engineer 
+# Anand, 👨‍💻  Data Analyst @ Nisje
 
-- 👨‍🎓 MSc AI @ De Montfort University Dubai  
-- 💻 Ex - Software Engineer at Ainqa
+<-- - 👨‍🎓 MSc AI @ De Montfort University Dubai  -->
+
+- 💻 I work for Nisje
 - 📝 I blog at [anand.dev/blog](https://medium.com/@jeevaanand93002).
 - 📜 [My Resume](https://drive.google.com/file/d/13CJdFag86FhBb2O0ZoPSu-dDCX1KyVoe/view?usp=sharing).
 
