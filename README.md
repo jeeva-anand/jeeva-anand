@@ -7,6 +7,8 @@
 
 To know more about me, visit [anand.dev/about](https://jeevaanand.vercel.app/).<br/><br/>
 
+<br/>
+
 ## Work Experience
 
 | 🏢 Company | 💼 Role | ⏰ Duration |
@@ -38,6 +40,7 @@ To know more about me, visit [anand.dev/about](https://jeevaanand.vercel.app/).<
 | [Hindusthan College, Coimbatore](https://hicet.ac.in/) |Coding & Debugging | 07 Feb 2020  |<p align="center">Third </p>| [Click](https://drive.google.com/file/d/16UFWWk5AwMaRVx75rUAyNFFPOVLqb0_x/view)   
 
 <br/>
+
 ## Awards & Achievements
 
 | 🏫 Organization Name | 📅 Date  | 🌟 Award  |🔗 Link |
@@ -45,6 +48,7 @@ To know more about me, visit [anand.dev/about](https://jeevaanand.vercel.app/).<
 | Pioneer College, Coimbatore | 02 June 2022 | Best Outgoing Student Award | [Click](https://media.licdn.com/dms/image/D562DAQG5I6Tdx-HXaQ/profile-treasury-image-shrink_800_800/0/1685180860661?e=1718704800&v=beta&t=V8yGncI2I2TJOd3TU_L8_tGi_7mTt24BwFg1PZZ82uc) 
 
 <br/>
+
 ## My Projects
 
 <!-- HASHNODE_Project:START -->
